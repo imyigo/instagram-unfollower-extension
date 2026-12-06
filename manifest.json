@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Takip Etmeyenler",
+  "version": "2.6.0",
+  "description": "Seni geri takip etmeyen hesapları bulur ve ayarlanabilir hızda takipten çıkar.",
+  "permissions": ["scripting"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Instagram Takip Etmeyenler" }
+}
